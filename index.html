@@ -572,14 +572,17 @@ function renderUserProfile(user) {
   document.getElementById('user-email').textContent = user.email || '';
 }
 
-document.getElementById('login-btn').addEventListener('click', async () => {
+document.getElementById('login-btn').addEventListener('click', () => {
   const errEl = document.getElementById('login-error');
-  errEl.textContent = '';
-  const { error } = await supabase.auth.signInWithOAuth({
+  errEl.textContent = 'Redirigiendo a Google...';
+  supabase.auth.signInWithOAuth({
     provider: 'google',
     options: { redirectTo: window.location.origin + window.location.pathname }
+  }).then(({ error }) => {
+    if (error) errEl.textContent = error.message;
+  }).catch(err => {
+    errEl.textContent = err.message || 'Error al conectar con Google';
   });
-  if (error) errEl.textContent = error.message;
 });
 
 document.getElementById('user-profile').addEventListener('click', (e) => {
