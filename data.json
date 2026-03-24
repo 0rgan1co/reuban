@@ -1,0 +1,439 @@
+{
+  "lastUpdated": "2026-03-17T12:00:00Z",
+  "initiatives": [
+    {
+      "id": "init-gridx",
+      "name": "GridX - CEO Challenge",
+      "description": "Pitch y acompañamiento de GridX en el programa CEO Challenge",
+      "color": "#6c5ce7",
+      "meetings": [
+        {
+          "id": "m-gridx-1",
+          "title": "GridX - CEO Challenge",
+          "date": "2026-03-16",
+          "url": "https://notes.granola.ai/d/a759dcfc-1d59-4b62-bcbf-5ff82d63b027",
+          "participants": ["Jorge Roldán", "GridX team"]
+        }
+      ],
+      "participants": ["Jorge Roldán", "GridX team"]
+    },
+    {
+      "id": "init-crea",
+      "name": "Congreso CREA",
+      "description": "Planificación del congreso de estrategia y cultura empresarial en el sector agropecuario",
+      "color": "#00b894",
+      "meetings": [
+        {
+          "id": "m-crea-1",
+          "title": "Planificación del congreso CREA",
+          "date": "2026-03-16",
+          "url": "https://notes.granola.ai/d/e6b08fae-cc05-4b38-86c2-7fbd91719cfd",
+          "participants": ["Jorge Roldán", "Fede", "Lau"]
+        }
+      ],
+      "participants": ["Jorge Roldán", "Fede", "Lau", "Bernardo"]
+    },
+    {
+      "id": "init-lipok",
+      "name": "Lipok",
+      "description": "Acompañamiento de la startup Lipok — bioplásticos, ronda de inversión",
+      "color": "#fdcb6e",
+      "meetings": [
+        {
+          "id": "m-lipok-1",
+          "title": "Lipok startup pitch",
+          "date": "2026-03-13",
+          "url": "https://notes.granola.ai/d/e3aa5032-3f29-4520-9b31-a79b92aa210f",
+          "participants": ["Jorge Roldán", "Mario", "Lipok team"]
+        }
+      ],
+      "participants": ["Jorge Roldán", "Mario", "Lipok team"]
+    },
+    {
+      "id": "init-jose-antonio",
+      "name": "Exploración José y Antonio",
+      "description": "Sesiones de coaching/exploración con José y Antonio — cambio personal y liderazgo",
+      "color": "#e17055",
+      "meetings": [
+        {
+          "id": "m-jose-1",
+          "title": "Exploración José y Antonio",
+          "date": "2026-03-13",
+          "url": "https://notes.granola.ai/d/55b07e01-6577-476d-9ed0-e996fc89d248",
+          "participants": ["Jorge Roldán", "José", "Antonio"]
+        }
+      ],
+      "participants": ["Jorge Roldán", "José", "Antonio"]
+    },
+    {
+      "id": "init-equipo-semanal",
+      "name": "Equipo Semanal",
+      "description": "Reuniones semanales del equipo core — alineación, facilitación, agenda",
+      "color": "#0984e3",
+      "meetings": [
+        {
+          "id": "m-ocupado-1",
+          "title": "Ocupado",
+          "date": "2026-03-12",
+          "url": "https://notes.granola.ai/d/20259296-5c92-4e56-94d8-82e2e6fbb442",
+          "participants": ["Jorge Roldán", "Tomás", "Equipo"]
+        },
+        {
+          "id": "m-roles-1",
+          "title": "Roles y responsabilidades IA",
+          "date": "2026-03-10",
+          "url": "https://notes.granola.ai/d/6ccca2be-7311-473f-85ce-15db4a67a8d9",
+          "participants": ["Jorge Roldán", "Agustina", "Equipo"]
+        }
+      ],
+      "participants": ["Jorge Roldán", "Tomás", "Agustina", "Equipo"]
+    },
+    {
+      "id": "init-plasticola",
+      "name": "Task Force Plasticola",
+      "description": "Proyecto Plasticola — muestras, orden de compra, timeline productivo",
+      "color": "#e84393",
+      "meetings": [
+        {
+          "id": "m-plasticola-1",
+          "title": "Task Force PLASTICOLA",
+          "date": "2026-03-12",
+          "url": "https://notes.granola.ai/d/00e02285-e6e5-4a1d-9f08-35482cbd9c70",
+          "participants": ["Jorge Roldán", "Task Force"]
+        }
+      ],
+      "participants": ["Jorge Roldán", "Task Force"]
+    },
+    {
+      "id": "init-solucion-comercial",
+      "name": "Solución Comercial (Rick + Edu)",
+      "description": "Desarrollo de solución comercial con landing, dataset simulado y demo",
+      "color": "#00cec9",
+      "meetings": [
+        {
+          "id": "m-rick-1",
+          "title": "Rick + Edu + Jota",
+          "date": "2026-03-09",
+          "url": "https://notes.granola.ai/d/ca5884b6-7e4f-43f6-80cb-2c2491da9855",
+          "participants": ["Jorge Roldán", "Rick", "Edu"]
+        }
+      ],
+      "participants": ["Jorge Roldán", "Rick", "Edu"]
+    },
+    {
+      "id": "init-cloud-cowork",
+      "name": "Cloud Cowork",
+      "description": "Análisis conjunto y búsqueda de clientes — presentación para C-level",
+      "color": "#a29bfe",
+      "meetings": [
+        {
+          "id": "m-cloud-1",
+          "title": "Cloud Cowork análisis",
+          "date": "2026-03-09",
+          "url": "https://notes.granola.ai/d/c115b371-be1d-4d0b-9ffa-e057890dd101",
+          "participants": ["Jorge Roldán", "Team"]
+        }
+      ],
+      "participants": ["Jorge Roldán", "Team"]
+    }
+  ],
+  "items": [
+    {
+      "id": "gridx-1",
+      "title": "GridX enviará novedades la próxima semana",
+      "type": "followup",
+      "status": "todo",
+      "owner": "GridX team",
+      "initiativeId": "init-gridx",
+      "sourceMeetingId": "m-gridx-1",
+      "context": "Follow-up pendiente del pitch de GridX. El equipo de GridX debe compartir novedades.",
+      "createdAt": "2026-03-16T18:13:00Z"
+    },
+    {
+      "id": "gridx-2",
+      "title": "Compartir calculadora interactiva del pitch",
+      "type": "followup",
+      "status": "todo",
+      "owner": "Jorge Roldán",
+      "initiativeId": "init-gridx",
+      "sourceMeetingId": "m-gridx-1",
+      "context": "Jorge se comprometió a enviar la calculadora interactiva usada en el pitch.",
+      "createdAt": "2026-03-16T18:13:00Z"
+    },
+    {
+      "id": "gridx-3",
+      "title": "Seguimiento técnico para profundizar detalles",
+      "type": "followup",
+      "status": "todo",
+      "owner": "Sin asignar",
+      "initiativeId": "init-gridx",
+      "sourceMeetingId": "m-gridx-1",
+      "context": "Pendiente una sesión técnica para profundizar en los detalles del proyecto.",
+      "createdAt": "2026-03-16T18:13:00Z"
+    },
+    {
+      "id": "crea-1",
+      "title": "Coordinar reunión con Bernardo para entender su enfoque",
+      "type": "task",
+      "status": "todo",
+      "owner": "Sin asignar",
+      "initiativeId": "init-crea",
+      "sourceMeetingId": "m-crea-1",
+      "context": "Hay que entender el enfoque de Bernardo antes de definir la agenda del congreso.",
+      "createdAt": "2026-03-16T12:13:00Z"
+    },
+    {
+      "id": "crea-2",
+      "title": "Revisar formulario de inscripción para segmentación",
+      "type": "task",
+      "status": "todo",
+      "owner": "Sin asignar",
+      "initiativeId": "init-crea",
+      "sourceMeetingId": "m-crea-1",
+      "context": "El formulario de inscripción necesita campos de segmentación para personalizar la experiencia.",
+      "createdAt": "2026-03-16T12:13:00Z"
+    },
+    {
+      "id": "crea-3",
+      "title": "Crear grupo de WhatsApp entre Jorge, Fede y Lau",
+      "type": "task",
+      "status": "todo",
+      "owner": "Sin asignar",
+      "initiativeId": "init-crea",
+      "sourceMeetingId": "m-crea-1",
+      "context": "Canal de coordinación rápida para el equipo del congreso.",
+      "createdAt": "2026-03-16T12:13:00Z"
+    },
+    {
+      "id": "crea-4",
+      "title": "Evaluar orador adicional vs. extensión de participación de Jorge",
+      "type": "task",
+      "status": "todo",
+      "owner": "Sin asignar",
+      "initiativeId": "init-crea",
+      "sourceMeetingId": "m-crea-1",
+      "context": "Decisión pendiente: ¿se suma un orador más o Jorge extiende su bloque?",
+      "createdAt": "2026-03-16T12:13:00Z"
+    },
+    {
+      "id": "crea-5",
+      "title": "Revisar feedback de congresos anteriores",
+      "type": "task",
+      "status": "todo",
+      "owner": "Sin asignar",
+      "initiativeId": "init-crea",
+      "sourceMeetingId": "m-crea-1",
+      "context": "Aprendizajes de ediciones nacionales y trirregionales anteriores.",
+      "createdAt": "2026-03-16T12:13:00Z"
+    },
+    {
+      "id": "lipok-1",
+      "title": "Planear viaje a EEUU (Indy Bayo) para conseguir inversión",
+      "type": "task",
+      "status": "todo",
+      "owner": "Mario / Lipok",
+      "initiativeId": "init-lipok",
+      "sourceMeetingId": "m-lipok-1",
+      "context": "Paso clave para la ronda de inversión de Lipok.",
+      "createdAt": "2026-03-13T12:00:00Z"
+    },
+    {
+      "id": "lipok-2",
+      "title": "Ensayos de campo y pruebas piloto con empresas",
+      "type": "task",
+      "status": "todo",
+      "owner": "Lipok team",
+      "initiativeId": "init-lipok",
+      "sourceMeetingId": "m-lipok-1",
+      "context": "Próximo hito técnico para validar el producto.",
+      "createdAt": "2026-03-13T12:00:00Z"
+    },
+    {
+      "id": "jose-1",
+      "title": "Enviar audio con acciones concretas de cambio personal",
+      "type": "task",
+      "status": "todo",
+      "owner": "José y Antonio",
+      "initiativeId": "init-jose-antonio",
+      "sourceMeetingId": "m-jose-1",
+      "context": "Cada uno envía audio el lunes con las acciones que pueden cambiar personalmente.",
+      "createdAt": "2026-03-13T12:00:00Z"
+    },
+    {
+      "id": "jose-2",
+      "title": "Intercambio de audios con Jorge antes de conversar entre ellos",
+      "type": "followup",
+      "status": "todo",
+      "owner": "José, Antonio, Jorge",
+      "initiativeId": "init-jose-antonio",
+      "sourceMeetingId": "m-jose-1",
+      "context": "Flujo: audios → Jorge → conversación entre ellos.",
+      "createdAt": "2026-03-13T12:00:00Z"
+    },
+    {
+      "id": "jose-3",
+      "title": "Probar cambios durante marzo (antes del nacimiento de Lupe)",
+      "type": "task",
+      "status": "todo",
+      "owner": "José y Antonio",
+      "initiativeId": "init-jose-antonio",
+      "sourceMeetingId": "m-jose-1",
+      "context": "Ventana de acción limitada: antes de que nazca Lupe.",
+      "createdAt": "2026-03-13T12:00:00Z"
+    },
+    {
+      "id": "jose-d1",
+      "title": "Próxima reunión: miércoles 19/03 a las 14:00",
+      "type": "decision",
+      "status": "todo",
+      "owner": "Equipo",
+      "initiativeId": "init-jose-antonio",
+      "sourceMeetingId": "m-jose-1",
+      "context": "Reunión agendada. Antonio fuera del 20-24 de marzo.",
+      "createdAt": "2026-03-13T12:00:00Z"
+    },
+    {
+      "id": "ocupado-d1",
+      "title": "Reunión confirmada: miércoles 18/03 11:30-13:30 en club de golf",
+      "type": "decision",
+      "status": "todo",
+      "owner": "Equipo",
+      "initiativeId": "init-equipo-semanal",
+      "sourceMeetingId": "m-ocupado-1",
+      "context": "Presencial en Belgrano. Objetivo: mantener reuniones semanales los miércoles.",
+      "createdAt": "2026-03-12T12:00:00Z"
+    },
+    {
+      "id": "ocupado-1",
+      "title": "Tomás facilitará la próxima sesión presencial",
+      "type": "task",
+      "status": "todo",
+      "owner": "Tomás",
+      "initiativeId": "init-equipo-semanal",
+      "sourceMeetingId": "m-ocupado-1",
+      "context": "Tomás toma rol de facilitador para la siguiente sesión.",
+      "createdAt": "2026-03-12T12:00:00Z"
+    },
+    {
+      "id": "ocupado-2",
+      "title": "Definir nombre del equipo y agenda detallada",
+      "type": "task",
+      "status": "todo",
+      "owner": "Team",
+      "initiativeId": "init-equipo-semanal",
+      "sourceMeetingId": "m-ocupado-1",
+      "context": "Pendiente para la próxima reunión.",
+      "createdAt": "2026-03-12T12:00:00Z"
+    },
+    {
+      "id": "roles-1",
+      "title": "Agustina refina definición de roles para el miércoles",
+      "type": "task",
+      "status": "todo",
+      "owner": "Agustina",
+      "initiativeId": "init-equipo-semanal",
+      "sourceMeetingId": "m-roles-1",
+      "context": "Entregable para la mesa estratégica del miércoles.",
+      "createdAt": "2026-03-10T12:00:00Z"
+    },
+    {
+      "id": "roles-2",
+      "title": "Armar hipótesis de iniciativa con 3 patas medibles",
+      "type": "task",
+      "status": "todo",
+      "owner": "Team",
+      "initiativeId": "init-equipo-semanal",
+      "sourceMeetingId": "m-roles-1",
+      "context": "Framework de 3 dimensiones medibles para la iniciativa.",
+      "createdAt": "2026-03-10T12:00:00Z"
+    },
+    {
+      "id": "roles-d1",
+      "title": "Reuniones 100% presenciales o virtuales — no híbridas",
+      "type": "decision",
+      "status": "todo",
+      "owner": "Equipo",
+      "initiativeId": "init-equipo-semanal",
+      "sourceMeetingId": "m-roles-1",
+      "context": "Decisión de formato: evitar el modo híbrido.",
+      "createdAt": "2026-03-10T12:00:00Z"
+    },
+    {
+      "id": "plasticola-1",
+      "title": "Muestras listas para mediados de abril",
+      "type": "task",
+      "status": "todo",
+      "owner": "Sin asignar",
+      "initiativeId": "init-plasticola",
+      "sourceMeetingId": "m-plasticola-1",
+      "context": "Timeline: muestras abril, orden de compra agosto.",
+      "createdAt": "2026-03-12T12:00:00Z"
+    },
+    {
+      "id": "plasticola-2",
+      "title": "Orden de compra para agosto",
+      "type": "task",
+      "status": "todo",
+      "owner": "Sin asignar",
+      "initiativeId": "init-plasticola",
+      "sourceMeetingId": "m-plasticola-1",
+      "context": "Milestone clave post-muestras.",
+      "createdAt": "2026-03-12T12:00:00Z"
+    },
+    {
+      "id": "rick-1",
+      "title": "Crear landing page vendiendo la solución comercial",
+      "type": "task",
+      "status": "todo",
+      "owner": "Jorge Roldán",
+      "initiativeId": "init-solucion-comercial",
+      "sourceMeetingId": "m-rick-1",
+      "context": "Landing page como pieza de venta para la solución comercial.",
+      "createdAt": "2026-03-09T12:00:00Z"
+    },
+    {
+      "id": "rick-2",
+      "title": "Simular datos del problema comercial (productos, distribuidores, scoring)",
+      "type": "task",
+      "status": "todo",
+      "owner": "Rick y Edu",
+      "initiativeId": "init-solucion-comercial",
+      "sourceMeetingId": "m-rick-1",
+      "context": "Dataset simulado para el demo de la solución.",
+      "createdAt": "2026-03-09T12:00:00Z"
+    },
+    {
+      "id": "rick-3",
+      "title": "Preparar demo enfocado en decisiones comerciales vs logísticas",
+      "type": "task",
+      "status": "todo",
+      "owner": "Rick y Edu",
+      "initiativeId": "init-solucion-comercial",
+      "sourceMeetingId": "m-rick-1",
+      "context": "El demo debe diferenciar claramente el valor comercial del logístico.",
+      "createdAt": "2026-03-09T12:00:00Z"
+    },
+    {
+      "id": "cloud-1",
+      "title": "Refinar presentación para nivel CEO/accionistas (3-4 slides)",
+      "type": "task",
+      "status": "todo",
+      "owner": "Sin asignar",
+      "initiativeId": "init-cloud-cowork",
+      "sourceMeetingId": "m-cloud-1",
+      "context": "Versión ejecutiva de la presentación para audiencia C-level.",
+      "createdAt": "2026-03-09T12:00:00Z"
+    },
+    {
+      "id": "cloud-2",
+      "title": "Buscar nuevos clientes conjuntamente",
+      "type": "followup",
+      "status": "todo",
+      "owner": "Team",
+      "initiativeId": "init-cloud-cowork",
+      "sourceMeetingId": "m-cloud-1",
+      "context": "Esfuerzo conjunto de búsqueda de nuevos clientes post-análisis.",
+      "createdAt": "2026-03-09T12:00:00Z"
+    }
+  ]
+}
