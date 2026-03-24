@@ -514,7 +514,7 @@
 const SUPABASE_URL = 'https://tsckgbjxavfyrvyjvbix.supabase.co';
 const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRzY2tnYmp4YXZmeXJ2eWp2Yml4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMzMzQzNDcsImV4cCI6MjA4ODkxMDM0N30.HrEq6y-OiFDpndsJrXEjCGDOfFgic_o4S9QDLWJes88';
 
-const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
 let currentUser = null;
 let DATA = { initiatives:[], items:[], meetings:[], participants:[], meetingParticipants:[], comments:[] };
@@ -528,14 +528,14 @@ const LABEL_COLORS = [
 
 // ══ AUTH ══
 async function initAuth() {
-  const { data: { session } } = await supabase.auth.getSession();
+  const { data: { session } } = await sb.auth.getSession();
   if (session) {
     handleAuthSuccess(session.user);
   } else {
     showLogin();
   }
 
-  supabase.auth.onAuthStateChange((event, session) => {
+  sb.auth.onAuthStateChange((event, session) => {
     if (event === 'SIGNED_IN' && session) {
       handleAuthSuccess(session.user);
     } else if (event === 'SIGNED_OUT') {
@@ -575,7 +575,7 @@ function renderUserProfile(user) {
 document.getElementById('login-btn').addEventListener('click', () => {
   const errEl = document.getElementById('login-error');
   errEl.textContent = 'Redirigiendo a Google...';
-  supabase.auth.signInWithOAuth({
+  sb.auth.signInWithOAuth({
     provider: 'google',
     options: { redirectTo: window.location.origin + window.location.pathname }
   }).then(({ error }) => {
@@ -592,7 +592,7 @@ document.getElementById('user-profile').addEventListener('click', (e) => {
 document.addEventListener('click', () => document.getElementById('user-menu').classList.remove('open'));
 
 document.getElementById('logout-btn').addEventListener('click', async () => {
-  await supabase.auth.signOut();
+  await sb.auth.signOut();
 });
 
 // ══ LOAD DATA ══
@@ -601,12 +601,12 @@ async function loadData() {
   dot.className = 'db-dot loading'; label.textContent = 'Conectando...';
   try {
     const [initRes, itemsRes, meetRes, partsRes, mpRes, commRes] = await Promise.all([
-      supabase.from('reuban_initiatives').select('*').order('name'),
-      supabase.from('reuban_items').select('*').order('created_at', { ascending: false }),
-      supabase.from('reuban_meetings').select('*').order('date', { ascending: false }),
-      supabase.from('reuban_participants').select('*').order('name'),
-      supabase.from('reuban_meeting_participants').select('*').order('meeting_id'),
-      supabase.from('reuban_comments').select('*').order('created_at')
+      sb.from('reuban_initiatives').select('*').order('name'),
+      sb.from('reuban_items').select('*').order('created_at', { ascending: false }),
+      sb.from('reuban_meetings').select('*').order('date', { ascending: false }),
+      sb.from('reuban_participants').select('*').order('name'),
+      sb.from('reuban_meeting_participants').select('*').order('meeting_id'),
+      sb.from('reuban_comments').select('*').order('created_at')
     ]);
     if (initRes.error) throw initRes.error;
     DATA.initiatives = initRes.data || [];
@@ -869,7 +869,7 @@ async function createNewItem(status) {
   cancelNewItem(status);
   render();
   try {
-    const { error } = await supabase.from('reuban_items').insert([newItem]);
+    const { error } = await sb.from('reuban_items').insert([newItem]);
     if (error) console.error('Insert error:', error);
   } catch(e) { console.error(e); }
 }
@@ -1162,25 +1162,25 @@ async function changeStatus(id, status) {
   if (status === 'done') item.completed_at = new Date().toISOString();
   else item.completed_at = null;
   render(); if (currentModalId === id) openModal(id);
-  try { await supabase.from('reuban_items').update({status, completed_at: item.completed_at}).eq('id', id); } catch(e) { console.error(e); }
+  try { await sb.from('reuban_items').update({status, completed_at: item.completed_at}).eq('id', id); } catch(e) { console.error(e); }
 }
 
 async function changeImportance(id, importance) {
   const item = DATA.items.find(i => i.id === id); if (!item) return;
   item.importance = importance; render(); if (currentModalId === id) openModal(id);
-  try { await supabase.from('reuban_items').update({importance}).eq('id', id); } catch(e) { console.error(e); }
+  try { await sb.from('reuban_items').update({importance}).eq('id', id); } catch(e) { console.error(e); }
 }
 
 async function changeOwner(id, owner) {
   const item = DATA.items.find(i => i.id === id); if (!item) return;
   item.owner = owner || 'Sin asignar'; render();
-  try { await supabase.from('reuban_items').update({owner: item.owner}).eq('id', id); } catch(e) { console.error(e); }
+  try { await sb.from('reuban_items').update({owner: item.owner}).eq('id', id); } catch(e) { console.error(e); }
 }
 
 async function changeDueDate(id, due_date) {
   const item = DATA.items.find(i => i.id === id); if (!item) return;
   item.due_date = due_date || null; render(); if (currentModalId === id) openModal(id);
-  try { await supabase.from('reuban_items').update({due_date: item.due_date}).eq('id', id); } catch(e) { console.error(e); }
+  try { await sb.from('reuban_items').update({due_date: item.due_date}).eq('id', id); } catch(e) { console.error(e); }
 }
 
 async function toggleLabel(id, labelName) {
@@ -1190,7 +1190,7 @@ async function toggleLabel(id, labelName) {
   else labels.push(labelName);
   item.labels = labels.join(',');
   render(); if (currentModalId === id) openModal(id);
-  try { await supabase.from('reuban_items').update({labels: item.labels}).eq('id', id); } catch(e) { console.error(e); }
+  try { await sb.from('reuban_items').update({labels: item.labels}).eq('id', id); } catch(e) { console.error(e); }
 }
 
 function editTitle() {
@@ -1207,7 +1207,7 @@ async function saveTitle(id, newTitle) {
   const item = DATA.items.find(i => i.id === id); if (!item) return;
   newTitle = newTitle.trim(); if (!newTitle) newTitle = item.title;
   item.title = newTitle; render(); openModal(id);
-  try { await supabase.from('reuban_items').update({title: newTitle}).eq('id', id); } catch(e) { console.error(e); }
+  try { await sb.from('reuban_items').update({title: newTitle}).eq('id', id); } catch(e) { console.error(e); }
 }
 
 function editDescription() {
@@ -1228,7 +1228,7 @@ async function saveDescription() {
   const input = document.getElementById('modal-desc-edit');
   item.description = input.value.trim();
   render(); openModal(currentModalId);
-  try { await supabase.from('reuban_items').update({description: item.description}).eq('id', currentModalId); } catch(e) { console.error(e); }
+  try { await sb.from('reuban_items').update({description: item.description}).eq('id', currentModalId); } catch(e) { console.error(e); }
 }
 
 async function addComment() {
@@ -1238,7 +1238,7 @@ async function addComment() {
   const author = currentUser?.user_metadata?.full_name || currentUser?.email || 'Usuario';
   const newComment = {item_id: currentModalId, author, content};
   try {
-    const { data, error } = await supabase.from('reuban_comments').insert([newComment]).select();
+    const { data, error } = await sb.from('reuban_comments').insert([newComment]).select();
     if (data && data.length) DATA.comments.push(data[0]);
     else DATA.comments.push({id: crypto.randomUUID(), ...newComment, created_at: new Date().toISOString()});
   } catch(e) {
